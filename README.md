@@ -21,12 +21,12 @@ Python (Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn).
 - **Output** — segment scatter plots, revenue-share charts, and customer_segments.csv for downstream marketing
 
 ## Key Findings
-- Champions (a small fraction of customers) contribute a disproportionate majority of revenue — the classic Pareto pattern.
-- A clear At Risk segment exists: historically valuable customers with rising recency, ideal for win-back campaigns.
-- Hibernating customers are numerous but low-value; reactivation spend should be minimal.
+• Champions (a small fraction of customers) contribute a disproportionate majority of revenue — the classic Pareto pattern.<br>
+• A clear At Risk segment exists: historically valuable customers with rising recency, ideal for win-back campaigns.<br>
+• Hibernating customers are numerous but low-value; reactivation spend should be minimal.
 
 ## Recommended Actions per Segment
-• Champions — loyalty programme, early product access, referral incentives.<br>
-• Loyal Customers — cross-sell bundles and frequency-boosting offers.<br>
-• At Risk — time-limited win-back discounts before full churn.<br>
-• Hibernating — low-cost email reactivation only.
+- Champions — loyalty programme, early product access, referral incentives.
+- Loyal Customers — cross-sell bundles and frequency-boosting offers.
+- At Risk — time-limited win-back discounts before full churn.
+- Hibernating — low-cost email reactivation only.
